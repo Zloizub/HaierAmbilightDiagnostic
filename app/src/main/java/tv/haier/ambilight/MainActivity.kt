@@ -1,5 +1,5 @@
 package tv.haier.ambilight
-
+import android.view.View
 import android.app.Activity
 import android.content.BroadcastReceiver
 import android.content.Context
